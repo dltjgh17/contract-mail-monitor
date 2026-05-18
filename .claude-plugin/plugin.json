@@ -1,0 +1,9 @@
+{
+  "name": "contract-mail-monitor",
+  "version": "0.1.0",
+  "description": "Gmail 계약 메일 자동 감지 · 초안 생성 · 캘린더 연동 · 승인 후 발송 파이프라인. LLM Wiki 패턴과 연동해 상대방별 계약 이력을 누적 관리한다.",
+  "author": {
+    "name": "이서호 (루나르트)"
+  },
+  "keywords": ["contract", "gmail", "calendar", "scheduler", "llmwiki"]
+}
